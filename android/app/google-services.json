@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1006255894147",
+    "firebase_url": "https://assignment3-303da-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "assignment3-303da",
+    "storage_bucket": "assignment3-303da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1006255894147:android:b09558ad446bcc2d7c75b6",
+        "android_client_info": {
+          "package_name": "com.example.assignment3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCToJM7VSkHrZEy9FtcNHHOZua0mFVir9M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
